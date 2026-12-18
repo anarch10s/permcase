@@ -1,0 +1,4 @@
+[
+  {"role":"guest","action":"read","resource":"team report","allowed":false},
+  {"role":"member","action":"read","resource":"team report","allowed":true}
+]
